@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+:root{font-family:'DM Sans',Arial,sans-serif;color:#fff;background:#100609;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#45101e 0,#100609 55%);min-height:100vh}
+header{height:76px;padding:0 max(5%,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;background:#13080d;border-bottom:1px solid #4a202d;position:sticky;top:0;z-index:5}
+.brand{font-size:26px;font-weight:800;letter-spacing:3px;color:#e6b65c;text-decoration:none}.brand span{font-size:28px}
+nav{display:flex;gap:10px;align-items:center}.primary,.outline,.ghost,.gold-btn{border-radius:9px;padding:12px 17px;font-weight:700;cursor:pointer;border:1px solid transparent}
+.primary{background:#d71935;color:white}.primary:hover{background:#f02a48}.small{padding:10px 14px}.outline{border-color:#b33a50;background:transparent;color:#fff}.outline:hover{background:#32121c}.ghost{background:transparent;color:#e8c6cd}.gold-btn{background:#e6b65c;color:#211017}
+main{max-width:1120px;width:90%;margin:38px auto 70px}.hero{text-align:center;padding:65px 20px;border:1px solid #713043;border-radius:22px;background:linear-gradient(135deg,rgba(107,10,32,.75),rgba(20,7,13,.95) 65%,rgba(68,13,29,.8));box-shadow:0 20px 70px #0007}
+.crown{font-size:48px;color:#e6b65c}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#e6b65c}.hero h1{font-size:clamp(42px,8vw,72px);letter-spacing:5px;margin:12px 0;color:#e6b65c}.hero h1 span{color:white}.muted{color:#c5aeb4;line-height:1.6}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+.notice,.balance-card,.game-card,.auth-panel,.game-panel{background:#211017;border:1px solid #512533;border-radius:16px}
+.notice{padding:18px;margin:22px 0;color:#f0dce1}.notice p{color:#c5aeb4}
+.balance-card{margin:26px 0;padding:24px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(110deg,#30121c,#1b0c12)}
+.balance-card strong{display:block;font-size:38px;color:#e6b65c;margin:8px 0}.balance-card small{font-size:16px}.token{font-size:40px;color:#e6b65c;border:1px solid #8b6635;border-radius:50%;width:75px;height:75px;display:grid;place-items:center}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin:42px 0 18px}.section-heading h2{font-size:30px;margin:4px 0}.pill{border:1px solid #65303e;color:#e6b65c;border-radius:30px;padding:7px 12px;font-size:12px}
+.games-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.game-card{padding:23px;transition:.2s}.game-card:hover{transform:translateY(-4px);border-color:#b33a50}.game-icon{font-size:42px}.game-card h3{margin:14px 0 7px}.game-card p{font-size:13px;color:#c5aeb4;min-height:38px;line-height:1.5}.full{width:100%}
+.auth-panel,.game-panel{padding:28px;margin-top:25px;max-width:620px}.auth-panel h2,.game-panel h2{margin-top:5px}.auth-panel label{display:block;color:#d8c2c8;font-size:13px;margin:15px 0}.auth-panel input{display:block;width:100%;margin-top:8px;padding:13px;background:#14090e;border:1px solid #68404b;border-radius:8px;color:white;font:inherit}.message{color:#e6b65c;min-height:20px;font-size:13px}.message.error{color:#ff8293}.text-btn{background:none;border:0;color:#e6b65c;cursor:pointer;margin-top:10px;padding:8px 0}
+.game-result{height:150px;display:grid;place-items:center;font-size:64px;background:#160a10;border:1px solid #512533;border-radius:12px;margin:20px 0}.admin-stat{display:flex;justify-content:space-between;gap:15px;padding:15px 0;border-bottom:1px solid #4b2934;color:#cdbac0}.admin-stat b{color:#e6b65c;text-align:right}
+footer{text-align:center;padding:30px 15px;color:#987e86;font-size:11px;letter-spacing:1px;border-top:1px solid #321822}
+.hidden{display:none!important}
+@media(max-width:800px){.games-grid{grid-template-columns:repeat(2,1fr)}main{width:92%}}
+@media(max-width:480px){header{height:66px;padding:0 4%}.brand{font-size:21px}nav{gap:5px}nav button{padding:9px 10px;font-size:12px}.hero{padding:45px 15px}.games-grid{gap:10px}.game-card{padding:17px}.balance-card{padding:18px}.balance-card strong{font-size:30px}.section-heading h2{font-size:25px}}
